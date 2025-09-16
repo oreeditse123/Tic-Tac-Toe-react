@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.game {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 80px;
+  height: 80px;
+  margin: 4px;
+  background: #f9f9f9;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #222; /* Make text clearly visible */
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.square.X {
+  color: #e74c3c; /* Red for X */
+}
+
+.square.O {
+  color: #3498db; /* Blue for O */
+}
+
+
+.square:hover {
+  background: #e0e0e0;
+  transform: scale(1.05);
+}
+
+.square:active {
+  background: #ccc;
+  transform: scale(0.98);
+}
+
+.status {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.game-info ol {
+  padding-left: 18px;
+}
+
+.game-info button {
+  background: #74ebd5;
+  border: none;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.game-info button:hover {
+  background: #57c4b3;
+  color: white;
+}
